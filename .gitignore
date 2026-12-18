@@ -1,0 +1,22 @@
+# Keep local inputs, profiles and exports out of Git
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+profiles/
+personal.json
+inputs/
+outputs/
+local-tests/
+*.zip
+*.png
+*.jpeg
+*.jpg
+*.webp
+*.heic
+*.tiff
+*.gif

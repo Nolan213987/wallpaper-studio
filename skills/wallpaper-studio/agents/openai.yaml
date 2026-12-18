@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wallpaper Studio · 壁纸工坊"
+  short_description: "批量制作四种壁纸和六张展示图，支持自选头像、署名与分包交付"
+  default_prompt: "用 $wallpaper-studio 将原图适配为四张纯壁纸和六张设备展示图，按我的要求设置头像与署名，未指定时都不加，检查后分别打包。"
